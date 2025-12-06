@@ -1,0 +1,29 @@
+# Compiled files
+*.o
+*.out
+*.exe
+FIbo_dic
+Fibonacci
+ProblemH
+ProblemJ
+Songuyento
+Temperature
+TestC
+VectorExample
+Vector_framework
+arraymax
+arraysequence
+insorabit
+maytinh
+sieusonguyento
+testC
+testC2
+
+# Debug symbols
+*.dSYM/
+
+# System files
+.DS_Store
+
+# IDE
+.vscode/
